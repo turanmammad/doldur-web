@@ -11,13 +11,13 @@
 - Stansiya sayı yalnız operatorun öz mənbəsi verəndə göstərilir (iVolt, ELEKTRA AZ, Electrify.az); soket sayından hesablanmır.
 - «Şarj məntəqəsi» — məkanın sinonimidir (dövlət reyestrinin termini).
 
-## Əsas faktlar (21.11.2026 06:10 Bakı vaxtı, Doldur bazası)
+## Əsas faktlar (22.11.2026 06:10 Bakı vaxtı, Doldur bazası)
 
 - Aktiv şarj məkanı: 560 (DC olan: 485; yalnız AC: 75); aktiv soket: 1228.
 - Ümumi stansiya sayı verilmir: stansiya səviyyəsi yalnız bəzi operatorların mənbəsində var (aşağıda operator üzrə).
 - Adlı operatorlar: 11 əsas operator (≥3 məkan); 94 məkanda operator göstərilməyib.
 - Tarif: 298 məkanda qeydə alınıb, aralıq 0,25–0,40 ₼/kWh. Tarif qeydə alındığı tarixlə saxlanılır; köhnə ola bilər.
-- Canlı status: 177 məkanda (iVolt, ELEKTRA AZ, Electrify.az). Digərlərində status «bilinmir».
+- Canlı status: 176 məkanda (iVolt, ELEKTRA AZ, Electrify.az). Digərlərində status «bilinmir».
 - Bu fayl və statik səhifələr canlı status (boş/məşğul) və konkret məkanın qiymətini VERMİR — onlar Doldur xəritəsində və tətbiqindədir.
 
 ## Səhifələr
