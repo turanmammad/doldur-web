@@ -93,6 +93,10 @@ html.js .js-only{display:inline-flex!important}
 .src{font-size:15px;line-height:1.55}
 .src li{word-break:break-word}
 .upd{font-size:14px;color:var(--faint)}
+.places{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px 20px;margin:0 0 18px}
+.places h2{margin:0 0 6px;font-family:'Manrope',sans-serif;font-weight:700;font-size:17px}
+.places p{margin:6px 0;font-size:15px;line-height:1.6}
+.places a{color:var(--accent-text)}
 .friend{background:var(--elev);border:1px solid var(--accent-border);border-radius:18px;padding:22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 .friend div{flex:1 1 260px;display:flex;flex-direction:column;gap:4px}
 .friend h2{margin:0;font-family:'Manrope',sans-serif;font-weight:700;font-size:19px}

@@ -118,16 +118,30 @@
     send('web_page_view', props);
   }
 
-  // Mağaza klikləri: data-store və ya link ünvanı ilə (bütün səhifələr, xəritə daxil)
+  // Mağaza klikləri: data-store və ya link ünvanı ilə (bütün səhifələr, xəritə daxil).
+  // 26.11: smart link (get.doldur.pro-tech.az) — mağazanı cihaz seçir: Android → play, iPhone/iPad → ios,
+  // kompüter → «get» (səhifə hər iki mağazanı göstərir; gündəlik hesabatın play/ios sayına düşmür).
+  // `place` — düymənin yeri (data-place; mağaza linkindəki utm_medium / ct ilə eyni ad).
+  function smartStore() {
+    var u = navigator.userAgent || '';
+    if (/android/i.test(u)) return 'play';
+    if (/iphone|ipad|ipod/i.test(u) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios';
+    return 'get';
+  }
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
     if (!a) return;
     var href = a.getAttribute('href') || '';
     var store = a.getAttribute('data-store') ||
       (href.indexOf('play.google.com/store/apps/details?id=az.doldur') >= 0 ? 'play' :
-        (href.indexOf('apps.apple.com') >= 0 && href.indexOf('6804632387') >= 0 ? 'ios' : ''));
-    if (store !== 'play' && store !== 'ios') return;
-    send('store_click', { store: store, page: pageType(location.pathname) });
+        (href.indexOf('apps.apple.com') >= 0 && href.indexOf('6804632387') >= 0 ? 'ios' :
+          (href.indexOf('get.doldur.pro-tech.az') >= 0 ? smartStore() : '')));
+    if (store !== 'play' && store !== 'ios' && store !== 'get') return;
+    var props = { store: store, page: pageType(location.pathname) };
+    var place = a.getAttribute('data-place');
+    if (place) props.place = clip(place.replace(/[^\w]/g, '_'), 30);
+    if (href.indexOf('get.doldur.pro-tech.az') >= 0) props.via = 'smart';
+    send('store_click', props);
   }, true);
 
   window.doldurDeviceId = deviceId;
