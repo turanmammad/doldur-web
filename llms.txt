@@ -11,19 +11,19 @@
 - Stansiya sayı yalnız operatorun öz mənbəsi verəndə göstərilir (iVolt, ELEKTRA AZ, Electrify.az); soket sayından hesablanmır.
 - «Şarj məntəqəsi» — məkanın sinonimidir (dövlət reyestrinin termini).
 
-## Əsas faktlar (28.12.2026 06:10 Bakı vaxtı, Doldur bazası)
+## Əsas faktlar (29.12.2026 06:10 Bakı vaxtı, Doldur bazası)
 
-- Aktiv şarj məkanı: 564 (DC olan: 487; yalnız AC: 77); aktiv soket: 1237.
+- Aktiv şarj məkanı: 567 (DC olan: 490; yalnız AC: 77); aktiv soket: 1242.
 - Ümumi stansiya sayı verilmir: stansiya səviyyəsi yalnız bəzi operatorların mənbəsində var (aşağıda operator üzrə).
 - Adlı operatorlar: 11 əsas operator (≥3 məkan); 94 məkanda operator göstərilməyib.
-- Tarif: 302 məkanda qeydə alınıb, aralıq 0,25–0,40 ₼/kWh. Tarif qeydə alındığı tarixlə saxlanılır; köhnə ola bilər.
-- Canlı status: 179 məkanda (iVolt, ELEKTRA AZ, Electrify.az). Digərlərində status «bilinmir».
+- Tarif: 305 məkanda qeydə alınıb, aralıq 0,22–0,40 ₼/kWh. Tarif qeydə alındığı tarixlə saxlanılır; köhnə ola bilər.
+- Canlı status: 182 məkanda (iVolt, ELEKTRA AZ, Electrify.az). Digərlərində status «bilinmir».
 - Bu fayl və statik səhifələr canlı status (boş/məşğul) və konkret məkanın qiymətini VERMİR — onlar Doldur xəritəsində və tətbiqindədir.
 
 ## Səhifələr
 
 - [Veb xəritə](https://doldur.pro-tech.az/xerite/): şarj məkanları, canlı status, qiymət, tam xərc, marşrut planı
-- [Bütün məkanlar](https://doldur.pro-tech.az/stansiya/): 564 məkan ərazilər üzrə
+- [Bütün məkanlar](https://doldur.pro-tech.az/stansiya/): 567 məkan ərazilər üzrə
 - [Şəhərlər](https://doldur.pro-tech.az/seher/): şəhər üzrə məkan və soket sayı, ən güclü məkanlar, operatorlar
 - [Operatorlar](https://doldur.pro-tech.az/operator/): operator üzrə məkan/stansiya/soket sayı, tarif aralığı, canlı status, tətbiq linkləri
 - [Bloq](https://doldur.pro-tech.az/bloq/): şarj qiymətləri, soket növləri, marşrut bələdçiləri
@@ -33,7 +33,7 @@
 ## Şəhərlər
 
 - [Bakı](https://doldur.pro-tech.az/seher/baki/): 316 məkan, 737 soket, DC olan məkan 291
-- [Abşeron rayonu](https://doldur.pro-tech.az/seher/abseron/): 27 məkan, 98 soket, DC olan məkan 21
+- [Abşeron rayonu](https://doldur.pro-tech.az/seher/abseron/): 28 məkan, 100 soket, DC olan məkan 22
 - [Gəncə](https://doldur.pro-tech.az/seher/gence/): 18 məkan, 32 soket, DC olan məkan 13
 - [Sumqayıt](https://doldur.pro-tech.az/seher/sumqayit/): 18 məkan, 50 soket, DC olan məkan 16
 - [Qusar](https://doldur.pro-tech.az/seher/qusar/): 12 məkan, 18 soket, DC olan məkan 9
@@ -47,9 +47,9 @@
 - [Yevlax](https://doldur.pro-tech.az/seher/yevlax/): 5 məkan, 6 soket, DC olan məkan 4
 - [Ağdaş](https://doldur.pro-tech.az/seher/agdas/): 4 məkan, 8 soket, DC olan məkan 3
 - [İsmayıllı](https://doldur.pro-tech.az/seher/ismayilli/): 4 məkan, 10 soket, DC olan məkan 2
+- [Kürdəmir](https://doldur.pro-tech.az/seher/kurdemir/): 4 məkan, 9 soket, DC olan məkan 4
 - [Quba](https://doldur.pro-tech.az/seher/quba/): 4 məkan, 7 soket, DC olan məkan 4
 - [Salyan](https://doldur.pro-tech.az/seher/salyan/): 4 məkan, 7 soket, DC olan məkan 4
-- [Kürdəmir](https://doldur.pro-tech.az/seher/kurdemir/): 3 məkan, 8 soket, DC olan məkan 3
 - [Laçın](https://doldur.pro-tech.az/seher/lacin/): 3 məkan, 9 soket, DC olan məkan 3
 - [Nabran](https://doldur.pro-tech.az/seher/nabran/): 3 məkan, 9 soket, DC olan məkan 3
 - [Naftalan](https://doldur.pro-tech.az/seher/naftalan/): 3 məkan, 3 soket, DC olan məkan 0
@@ -63,7 +63,7 @@
 
 ## Operatorlar
 
-- [iVolt](https://doldur.pro-tech.az/operator/ivolt/): 104 məkan, 265 stansiya, 357 soket; tarif aralığı 0,28–0,30 ₼/kWh; canlı status var
+- [iVolt](https://doldur.pro-tech.az/operator/ivolt/): 107 məkan, 268 stansiya, 362 soket; tarif aralığı 0,22–0,30 ₼/kWh; canlı status var
 - [Azərişıq](https://doldur.pro-tech.az/operator/azerisiq/): 74 məkan, stansiya sayı mənbədə yoxdur, 120 soket (soket sayı dövlət reyestrinə görədir, dəqiq olmaya bilər); tarif aralığı 0,26 ₼/kWh; canlı status yox
 - [ELEKTRA AZ](https://doldur.pro-tech.az/operator/elektra/): 68 məkan, 100 stansiya (67 məkanda), 180 soket; tarif aralığı 0,28–0,35 ₼/kWh; canlı status var
 - [TOK](https://doldur.pro-tech.az/operator/tok/): 52 məkan, stansiya sayı mənbədə yoxdur, 99 soket (soket sayı dövlət reyestrinə görədir, dəqiq olmaya bilər); tarif aralığı bazada yoxdur; canlı status yox
